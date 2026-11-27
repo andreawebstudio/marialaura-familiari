@@ -216,7 +216,7 @@ svg[viewBox] path, svg[viewBox] circle, svg[viewBox] rect { vector-effect: non-s
   padding-block: clamp(72px, 10vw, 130px);
 }
 .hero-media { position: absolute; inset: 0; z-index: -2; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
 /* overlay bianco più leggero: la foto resta visibile, il centro garantisce la leggibilità */
 .hero-overlay {
   position: absolute; inset: 0; z-index: -1;
