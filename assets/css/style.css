@@ -220,7 +220,7 @@ svg[viewBox] path, svg[viewBox] circle, svg[viewBox] rect { vector-effect: non-s
 /* overlay bianco più leggero: la foto resta visibile, il centro garantisce la leggibilità */
 .hero-overlay {
   position: absolute; inset: 0; z-index: -1;
-  background: radial-gradient(ellipse 60% 70% at 50% 50%, rgba(255, 255, 255, .7) 0%, rgba(255, 255, 255, .55) 55%, rgba(255, 255, 255, .4) 100%);
+  background: radial-gradient(ellipse 60% 70% at 50% 50%, rgba(255, 255, 255, .62) 0%, rgba(255, 255, 255, .46) 55%, rgba(255, 255, 255, .3) 100%);
 }
 .hero-content { text-align: center; max-width: 940px; }
 .hero h1 {
@@ -242,7 +242,7 @@ svg[viewBox] path, svg[viewBox] circle, svg[viewBox] rect { vector-effect: non-s
 
 @media (max-width: 760px) {
   .hero { min-height: auto; padding-block: 76px 84px; }
-  .hero-overlay { background: rgba(255, 255, 255, .62); }
+  .hero-overlay { background: rgba(255, 255, 255, .55); }
   .hero-actions { flex-direction: column; align-items: stretch; max-width: 340px; margin-inline: auto; }
   .hero-actions .btn { white-space: normal; }
 }
@@ -362,17 +362,17 @@ svg[viewBox] path, svg[viewBox] circle, svg[viewBox] rect { vector-effect: non-s
 /* ==========================================================================
    06. SERVIZI — 2×2, card tutte della stessa dimensione
    ========================================================================== */
-.cards-2x2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: clamp(20px, 2.6vw, 32px); }
+.cards-2x2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: clamp(18px, 2.2vw, 26px); max-width: 940px; margin-inline: auto; }
 .card-service { overflow: hidden; display: flex; flex-direction: column; height: 100%; }
-.card-media { flex: none; aspect-ratio: 16 / 9; overflow: hidden; background: var(--blush); }
+.card-media { flex: none; aspect-ratio: 2 / 1; overflow: hidden; background: var(--blush); }
 .card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--ease); }
 .card-service:hover .card-media img { transform: scale(1.04); }
-.card-body { flex: 1; padding: clamp(24px, 2.6vw, 34px); text-align: center; }
+.card-body { flex: 1; padding: clamp(20px, 2.2vw, 28px); text-align: center; }
 .card-body h3 { margin-bottom: 12px; }
 .card-body p { margin: 0; font-size: .95em; }
 
 @media (max-width: 760px) {
-  .cards-2x2 { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  .cards-2x2 { grid-template-columns: 1fr; max-width: 520px; }
 }
 
 /* ==========================================================================
@@ -494,9 +494,9 @@ svg[viewBox] path, svg[viewBox] circle, svg[viewBox] rect { vector-effect: non-s
    10. CONTATTI — solo il form, centrato
    ========================================================================== */
 .contact-form {
-  max-width: 640px; margin-inline: auto;
+  max-width: 540px; margin-inline: auto;
   background: var(--white); border-radius: var(--radius); box-shadow: 0 24px 50px -34px rgba(112, 38, 56, .5);
-  padding: clamp(24px, 3.2vw, 40px);
+  padding: clamp(22px, 2.6vw, 32px);
 }
 .field { margin: 0 0 18px; border: 0; padding: 0; min-width: 0; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
