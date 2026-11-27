@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: sostituire con il dominio definitivo
+Sitemap: https://www.dominio-da-definire.it/sitemap.xml
