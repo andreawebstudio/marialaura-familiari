@@ -107,8 +107,8 @@ h2 em { color: var(--accent); font-weight: 500; }
   transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease),
               border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
-.btn-primary { background: var(--accent); color: var(--white); box-shadow: 0 8px 20px -12px rgba(218, 31, 66, .6); }
-.btn-primary:hover { background: var(--burgundy); box-shadow: 0 10px 24px -14px rgba(112, 38, 56, .6); }
+.btn-primary { background: var(--accent); color: var(--white); box-shadow: none; }
+.btn-primary:hover { background: var(--burgundy); }
 .btn-secondary { background: transparent; color: var(--burgundy); border-color: var(--burgundy); }
 .btn-secondary:hover { background: var(--burgundy); color: var(--white); }
 .btn-block { width: 100%; }
